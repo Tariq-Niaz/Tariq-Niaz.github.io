@@ -1,6 +1,7 @@
 ironsrc.com, 687437, DIRECT
 google.com, pub-9012747777817473, DIRECT, f08c47fec0942fa0
 vungle.com, 6af889a7efb36623c2601df1, DIRECT, c107d686becd2d77
+liftoff.ai, 6af889a7efb36623c2601df1, DIRECT, c107d686becd2d77
 inmobi.com, 937b0e4efb134da8a26295435effdbec, DIRECT, 83e75a7ae333ca9d
 yandex.com, 334988251, DIRECT
 yango-ads.com, 334988251, DIRECT
